@@ -1,0 +1,6 @@
+# Tool-specific skill folders are generated from .agents/skills/ (see AGENTS.md)
+.claude/skills/
+
+# OS clutter
+.DS_Store
+Thumbs.db
