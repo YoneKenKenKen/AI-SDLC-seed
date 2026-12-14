@@ -10,8 +10,7 @@ An AI assistant can produce a working app from a single prompt. What it doesn't 
 
 Large organizations adopted software development life cycle (SDLC) practices to help reduce these problems. Scoped tickets, test evidence, design records, review; these exist to manage many developers working over many years. But writing everything down is a real burden, and a solo developer or small team usually skips it.
 
-This kit came from my own practice: keeping big-team discipline on solo projects. What makes it affordable is that AI tools are doing the record keeping. 
-Decisions, rationale, alternatives considered, its own mistakes — while I make and approve every decision. I spend far less time writing things up, and more time making the decisions. It also helps when I return to a project I can pick up where I left off.
+This kit came from my own practice: keeping big-team discipline on solo projects. What makes it affordable is that AI tools draft the records — decisions, rationale, alternatives considered, and their own mistakes — while I make and approve every decision. I spend far less time writing things up and more time making decisions, and when I return to a project, I can pick up where I left off.
 
 Good records serve three purposes:
 
@@ -19,7 +18,7 @@ Good records serve three purposes:
 - **Context:** for the developer returning to the work after context switching
 - **Onboarding:** for new team members, and for AI tools starting a fresh session
 
-This kit is doubling as my proposal of AI tool governance a pillar of SDLC. We never had to contend on if a decision was made by an AI or not. We've all seen the excuse of "well the AI did it". And its unacceptable. This kit makes an explicit written record of what the human decided and what the AI contributed. 
+This kit is also my proposal for making AI governance a pillar of the SDLC. Until recently, we never had to ask whether a decision was made by a person or by an AI. We've all heard the excuse "well, the AI did it," and it's unacceptable. This kit keeps an explicit written record of what the human decided and what the AI contributed. 
 
 ## How it works
 
