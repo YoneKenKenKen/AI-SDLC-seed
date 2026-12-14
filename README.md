@@ -54,7 +54,10 @@ examples/            Worked examples (coming soon)
 
 ## Feedback
 
-This is a distillation of the practice I use on my personal projects, outside of work, and it doubles as a proposal. This worked for me. Does it work for you? It is not a finished method. Questions, criticism and suggestions are welcome as GitHub Issues, especially: where does this feel like too much process, and what breaks when more than one person uses it?
+This is a distillation of the practice I use on my personal projects, outside of work, and it doubles as a proposal. This worked for me. Does it work for you? It is not a finished method. Questions, criticism and suggestions are welcome, especially: where does this feel like too much process, and what breaks when more than one person uses it?
+
+- **Questions, opinions, and how you adapted it:** [Discussions](https://github.com/YoneKenKenKen/AI-SDLC-seed/discussions)
+- **Concrete problems** (a broken link, a skill that misfires): [Issues](https://github.com/YoneKenKenKen/AI-SDLC-seed/issues)
 
 ## Author
 
